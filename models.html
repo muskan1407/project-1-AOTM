@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generative AI - Popular Models</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
+</head>
+<body class="bg-dark text-white">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glassmorphic-nav" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🧠 **Gen AI**</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+                    <li class="nav-item"><a class="nav-link" href="applications.html">Applications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="models.html">Popular Models</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="page-header d-flex align-items-center text-center text-white" style="background-image: url('img/models-bg.jpg');">
+        <div class="container">
+            <h1 class="display-2 fw-bold mb-3 animated-text">The Key Players</h1>
+            <p class="lead">Exploring the leading models and architectures driving Generative AI.</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 text-primary fw-bold fade-in-up">Leading Generative Architectures</h2>
+            
+            <div class="row g-4">
+                <div class="col-lg-6 fade-in-left">
+                    <div class="glassmorphic-card p-4 h-100">
+                        <h3 class="text-success mb-3">💡 **GPT Series (OpenAI)**</h3>
+                        <p class="text-muted">Generative Pre-trained Transformer</p>
+                        <p>The GPT series (GPT-3, GPT-4, etc.) are the most well-known Large Language Models (LLMs). They are based on the **Transformer** architecture and trained on massive text corpora to perform a wide variety of tasks like writing, summarizing, and coding.</p>
+                        <ul class="list-unstyled small">
+                            <li>*Architecture: Transformer-based (Decoder-only)*</li>
+                            <li>*Primary Output: Text, Code*</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 fade-in-right">
+                    <div class="glassmorphic-card p-4 h-100">
+                        <h3 class="text-success mb-3">🖼️ **DALL-E / Stable Diffusion**</h3>
+                        <p class="text-muted">Diffusion Models</p>
+                        <p>These models specialize in **Text-to-Image** generation. They work by iteratively removing 'noise' from a scrambled image until it matches the text prompt. This process, known as **Diffusion**, creates highly detailed and contextually accurate visuals.</p>
+                        <ul class="list-unstyled small">
+                            <li>*Architecture: Diffusion Model*</li>
+                            <li>*Primary Output: Images, Visuals*</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 fade-in-left">
+                    <div class="glassmorphic-card p-4 h-100">
+                        <h3 class="text-success mb-3">⚔️ **Generative Adversarial Networks (GANs)**</h3>
+                        <p class="text-muted">The Competition Engine</p>
+                        <p>GANs consist of a **Generator** network (creates content) and a **Discriminator** network (judges authenticity). They train in competition until the Generator can create content realistic enough to fool the Discriminator. They were foundational for realistic image generation.</p>
+                        <ul class="list-unstyled small">
+                            <li>*Architecture: Two competing Neural Networks*</li>
+                            <li>*Primary Output: Images, Synthetic Data*</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 fade-in-right">
+                    <div class="glassmorphic-card p-4 h-100">
+                        <h3 class="text-success mb-3">🌐 **Gemini / Claude**</h3>
+                        <p class="text-muted">Multimodal and Safety-Focused</p>
+                        <p>Advanced models designed for **multimodal** capabilities (processing text, images, and audio simultaneously) and trained with a strong emphasis on safety and helpfulness. They represent the frontier of AI that can reason across different types of data.</p>
+                        <ul class="list-unstyled small">
+                            <li>*Architecture: Highly Advanced Transformer/Multimodal*</li>
+                            <li>*Primary Output: Text, Code, Multimodal Reasoning*</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-center py-3">
+        <p class="mb-0">&copy; 2025 Generative AI Unveiled. Designed with **Bootstrap, Custom CSS Transitions, and AI-Generated Content**.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
